@@ -1,0 +1,15 @@
+# Request (ว่าง เพราะ service node ดึงข้อมูลจาก topic เอง)
+---
+# Response
+bool person_detected
+float64 person_x
+float64 person_y
+float64 person_z
+string person_behavior
+
+bool door_detected
+float64 door_x
+float64 door_y
+float64 door_z
+
+string status_message
